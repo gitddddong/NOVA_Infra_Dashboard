@@ -6,10 +6,10 @@ try:
     # 1. 데이터 불러오기 및 결합
     # ----------------------------------------------------------------------
     # 기본 데이터 로드 (전체 교통량 및 도로 정보)
-    df_vol = pd.read_csv('volume.csv', encoding='utf-8', skiprows=8, header=None)
+    df_vol = pd.read_csv('outside_data/volume.csv', encoding='utf-8', skiprows=8, header=None)
 
     # 버스/트럭 교통량 로드
-    df_bus_truck = pd.read_csv('BUSVolume(LINK).csv', encoding='utf-8', skiprows=8, header=None)
+    df_bus_truck = pd.read_csv('outside_data/BUSVolume(LINK).csv', encoding='utf-8', skiprows=8, header=None)
 
     # 필요한 컬럼만 추출하여 df_analysis 생성
     info_cols_indices = [0, 2, 3, 5, 6]
