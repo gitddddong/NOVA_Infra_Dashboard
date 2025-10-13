@@ -2,7 +2,7 @@ import pandas as pd
 import numpy as np
 
 # 입력 파일과 출력 파일 이름 정의
-source_file = '서울시 공동주택 아파트 정보.csv'
+source_file = '서울시 공동주택 아파트 정보 (1).csv'
 output_file = 'seoul_old_apartments_corrected.csv'  # 보정된 파일이므로 이름 변경
 
 print(f">>> '{source_file}' 파일에서 재건축 후보 아파트 필터링 및 세대수 보정을 시작합니다.")
@@ -100,4 +100,5 @@ except FileNotFoundError:
 except KeyError as e:
     print(f"\n[오류] 원본 CSV 파일에서 필요한 컬럼을 찾을 수 없습니다: {e}")
 except Exception as e:
+
     print(f"\n[오류] 데이터 처리 중 문제가 발생했습니다: {e}")
