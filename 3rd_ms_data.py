@@ -5,7 +5,6 @@ from shapely.geometry import Point
 # --- [설정] 파일 경로 ---
 apartments_file = 'temp/seoul_old_apartments_corrected.csv'
 road_network_shapefile = 'outside_data/road_network.shp'
-
 congestion_file = 'temp/ultimate_final-final_hourly_congestion.csv'
 output_master_file = 'temp/master_data_with_radius(3km).csv'  # 결과 파일 이름 변경
 
