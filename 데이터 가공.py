@@ -9,8 +9,8 @@ def create_master_road_file_fixed():
     print("🚀 1단계 (수정): 서울시 도로 마스터 데이터 생성을 다시 시작합니다...")
 
     try:
-        gdf_lv55 = gpd.read_file("seoul_link_lev5.5_2023.shp", encoding='cp949')
-        gdf_lv6 = gpd.read_file("seoul_link_lev6_2023.shp", encoding='cp949')
+        gdf_lv55 = gpd.read_file("outside_data/seoul_link_lev5.5_2023.shp", encoding='cp949')
+        gdf_lv6 = gpd.read_file("outside_data/seoul_link_lev6_2023.shp", encoding='cp949')
         matching_df = pd.read_csv("level5.5_level6_matchingtable_2023.csv")
         print("✅ 3종류의 소스 데이터를 성공적으로 로드했습니다.")
     except Exception as e:
