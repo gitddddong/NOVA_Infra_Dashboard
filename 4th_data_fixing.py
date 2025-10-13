@@ -16,7 +16,7 @@ def create_final_dataset_guaranteed():
         # Level 5.5 도로 데이터 (속성 + 기본 좌표)
         gdf_lv55 = gpd.read_file("outside_data/seoul_link_lev5.5_2023.shp", encoding='cp949')
         # 혼잡도 데이터
-        congestion_df = pd.read_csv("master_data_with_radius(3km).csv")
+        congestion_df = pd.read_csv("temp/master_data_with_radius(3km).csv")
         print("✅ 호환성이 검증된 2종류의 핵심 파일을 성공적으로 로드했습니다.")
     except Exception as e:
         print(f"❌ 파일 로드 중 오류 발생: {e}")
@@ -48,7 +48,7 @@ def create_final_dataset_guaranteed():
 
     if len(final_gdf) > 0:
         final_gdf = final_gdf.to_crs(epsg=4326) # Folium 지도 표준 좌표계
-        output_filename = 'seoul_roads_with_congestion.geojson'
+        output_filename = 'temp/seoul_roads_with_congestion.geojson'
         final_gdf.to_file(output_filename, driver='GeoJSON')
         print(f"\n🎉 모든 작업 완료! 최종 분석용 파일 '{output_filename}'이 생성되었습니다.")
     else:

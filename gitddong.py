@@ -14,10 +14,10 @@ import numpy as np
 def load_data_and_model():
     """대시보드에 필요한 모든 데이터와 훈련된 AI 모델을 로드합니다."""
     try:
-        apt_master_df = pd.read_csv("master_data_with_radius(3km).csv")
-        hourly_congestion_df = pd.read_csv("all_traffic_data_for_simulation.csv")
-        roads_gdf = gpd.read_file("seoul_roads_with_congestion.geojson")
-        speed_model = joblib.load("speed_prediction_model.joblib")
+        apt_master_df = pd.read_csv("temp/master_data_with_radius(3km).csv")
+        hourly_congestion_df = pd.read_csv("temp/all_traffic_data_for_simulation.csv")
+        roads_gdf = gpd.read_file("temp/seoul_roads_with_congestion.geojson")
+        speed_model = joblib.load("temp/speed_prediction_model.joblib")
     except FileNotFoundError as e:
         st.error(f"오류: '{e.filename}' 파일을 찾을 수 없습니다. 데이터 처리 및 모델 훈련 스크립트를 먼저 실행해주세요.")
         return None, None, None, None, None

@@ -15,7 +15,7 @@ def train_speed_prediction_model():
 
     try:
         # 1. AI 학습용 데이터 로드
-        df_ml = pd.read_csv("ml_training_data.csv")
+        df_ml = pd.read_csv("temp/ml_training_data.csv")
         print(f"✅ 학습용 데이터 '{df_ml.shape[0]}'건 로드 완료.")
     except FileNotFoundError:
         print("❌ 'ml_training_data.csv' 파일을 찾을 수 없습니다. 1단계 스크립트를 먼저 실행해주세요.")
@@ -75,7 +75,7 @@ def train_speed_prediction_model():
         print("  - 평가: 보통입니다. 모델의 성능을 더 개선할 여지가 있습니다.")
 
     # --- 5. 훈련된 모델 저장 ---
-    output_filename = 'speed_prediction_model.joblib'
+    output_filename = 'temp/speed_prediction_model.joblib'
     joblib.dump(lgbm, output_filename)
 
     print(f"\n🎉 2단계 성공! 훈련된 AI 모델이 '{output_filename}' 파일로 저장되었습니다.")

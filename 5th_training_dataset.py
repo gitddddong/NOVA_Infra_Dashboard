@@ -9,8 +9,7 @@ def prepare_ml_training_data_fixed():
     print("🚀 1단계 (수정): AI 학습용 데이터 생성을 시작합니다...")
 
     try:
-        df_congestion = pd.read_csv("ultimate_final-final_hourly_congestion.csv")
-        #df_congestion = pd.read_csv("분석8(지원).py")
+        df_congestion = pd.read_csv("temp/ultimate_final-final_hourly_congestion.csv")
         df_speed = pd.read_csv("outside_data/AverageSpeed(LINK).csv")
         print("✅ 2개의 소스 데이터를 성공적으로 로드했습니다.")
     except FileNotFoundError as e:
@@ -59,7 +58,7 @@ def prepare_ml_training_data_fixed():
     df_final_ml.dropna(inplace=True)  # speed가 NaN인 행들이 여기서 제거됩니다.
     df_final_ml['LINK ID'] = df_final_ml['LINK ID'].astype(int)
 
-    output_filename = 'ml_training_data.csv'
+    output_filename = 'temp/ml_training_data.csv'
     df_final_ml.to_csv(output_filename, index=False, encoding='utf-8-sig')
 
     print(f"\n🎉 1단계 성공! AI 학습용 문제집 '{output_filename}'이 생성되었습니다.")

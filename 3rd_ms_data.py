@@ -3,10 +3,10 @@ import geopandas as gpd
 from shapely.geometry import Point
 
 # --- [설정] 파일 경로 ---
-apartments_file = 'seoul_old_apartments_corrected.csv'
-road_network_shapefile = 'road_network.shp'
-congestion_file = 'ultimate_final-final_hourly_congestion.csv'
-output_master_file = 'master_data_with_radius(3km).csv'  # 결과 파일 이름 변경
+apartments_file = 'temp/seoul_old_apartments_corrected.csv'
+road_network_shapefile = 'outside_data/road_network.shp'
+congestion_file = 'temp/ultimate_final-final_hourly_congestion.csv'
+output_master_file = 'temp/master_data_with_radius(3km).csv'  # 결과 파일 이름 변경
 
 print(">>> [Phase 1] '마스터 데이터' 생성을 시작합니다. (반경 5km 분석)")
 

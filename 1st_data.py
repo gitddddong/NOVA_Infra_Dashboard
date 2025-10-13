@@ -88,7 +88,7 @@ try:
 
     # 최종 결과 CSV 파일로 저장
     df_final_result = df_analysis[['LINK ID'] + final_congestion_cols]
-    output_filename = 'ultimate_final-final_hourly_congestion.csv'
+    output_filename = 'temp/ultimate_final-final_hourly_congestion.csv'
     df_final_result.to_csv(output_filename, index=False, encoding='utf-8-sig')
 
 
@@ -96,7 +96,7 @@ try:
     print(f"✅ 전체 결과가 '{output_filename}' 파일로 저장되었습니다.")
     print("\n[계산된 시간당 최종 혼잡도 데이터 샘플]")
     print(df_final_result.head())
-    all_data_filename = 'all_traffic_data_for_simulation.csv'
+    all_data_filename = 'temp/all_traffic_data_for_simulation.csv'
     df_analysis.to_csv(all_data_filename, index=False, encoding='utf-8-sig')
     print(f"\n✅ 시뮬레이션용 전체 데이터가 '{all_data_filename}' 파일로 저장되었습니다.")
 

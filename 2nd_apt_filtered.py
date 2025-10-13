@@ -2,14 +2,14 @@ import pandas as pd
 import numpy as np
 
 # 입력 파일과 출력 파일 이름 정의
-source_file = 'outside_data/서울시 공동주택 아파트 정보.csv'
-output_file = 'seoul_old_apartments_corrected.csv'  # 보정된 파일이므로 이름 변경
+source_file = 'outside_data/서울시 공동주택 아파트 정보 (1).csv'
+output_file = 'temp/seoul_old_apartments_corrected.csv'  # 보정된 파일이므로 이름 변경
 
 print(f">>> '{source_file}' 파일에서 재건축 후보 아파트 필터링 및 세대수 보정을 시작합니다.")
 
 try:
     # 1. 원본 데이터 불러오기
-    df = pd.read_csv(source_file, encoding='utf-8')
+    df = pd.read_csv(source_file, encoding='cp949')
     print("✅ 1. 원본 데이터 불러오기 완료")
 
     # 2. 분석에 필요한 컬럼 선택 및 이름 변경
