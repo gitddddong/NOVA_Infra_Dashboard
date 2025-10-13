@@ -17,12 +17,12 @@ def load_data_and_model():
     대시보드에 필요한 모든 데이터를 로드합니다.
     """
     try:
-        apt_master_df = pd.read_csv("master_data_with_radius(3km).csv", dtype={'LINK ID': str})
-        hourly_congestion_df = pd.read_csv("all_traffic_data_for_simulation.csv", dtype={'LINK ID': str})
-        roads_gdf = gpd.read_file("seoul_roads_with_congestion.geojson")
+        apt_master_df = pd.read_csv("temp/master_data_with_radius(3km).csv", dtype={'LINK ID': str})
+        hourly_congestion_df = pd.read_csv("temp/all_traffic_data_for_simulation.csv", dtype={'LINK ID': str})
+        roads_gdf = gpd.read_file("temp/seoul_roads_with_congestion.geojson")
         roads_gdf['level5.5_link_id'] = roads_gdf['level5.5_link_id'].astype(str)
-        speed_model = joblib.load("speed_prediction_model.joblib")
-        price_df = pd.read_csv("gu_average_price.csv")
+        speed_model = joblib.load("temp/speed_prediction_model.joblib")
+        price_df = pd.read_csv("outside_data/gu_average_price.csv")
 
     except FileNotFoundError as e:
         st.error(f"오류: '{e.filename}' 파일을 찾을 수 없습니다. 모든 필수 파일이 app.py와 같은 폴더에 있는지 확인해주세요.")
