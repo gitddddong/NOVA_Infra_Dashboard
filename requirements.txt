@@ -1,0 +1,13 @@
+pandas
+numpy
+geopandas
+shapely
+streamlit
+folium
+streamlit_folium
+plotly
+joblib
+scikit-learn
+lightgbm
+matplotlib
+dbfread

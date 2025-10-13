@@ -27,10 +27,14 @@ C:\HDCLab\NOVA_P1_GitDDong\data\level5.5_level6_matchingtable_2023.csv :
 좌우에 "",
 길이가 긴 이상 데이터 -> 삭제
 
-분석8(버스포함 혼잡도), 대신 분석찐찐최종
-apt filtered.py
-ms_data.py
-데이터 가공
-데이터가공2
-트레이닝 데이터셋
-train_model.py
+실행: =========================
+    분석8(버스포함 혼잡도), 대신 
+분석찐찐최종.py ==> 1
+    apt filtered.py ==> 2
+ms_data.py ==> 3
+    데이터 가공
+데이터가공2  ==> 4
+트레이닝 데이터셋 ==> 5
+train_model.py ==> 6
+
+streamlit run 버전1.py ==> 
